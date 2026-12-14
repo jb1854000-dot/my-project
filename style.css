@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #121212; /* Темный фон */
+    color: #f5f5f5;      /* Светлый текст */
+    min-height: 100vh;
+}
+
+.container {
+    width: 380px;
+    margin: 70px auto 40px;
+    text-align: center;
+}
+
+/* Карточки теперь темные и с мягкими углами */
+.login-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 35px 40px 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Блок логотипа */
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.logo-img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+.logo {
+    font-family: cursive;
+    font-size: 38px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.demo-label {
+    font-size: 10px;
+    color: #f59e0b;
+    background: #2d2410;
+    padding: 8px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Поля ввода с мягкими углами и темным фоном */
+input {
+    height: 44px;
+    padding: 10px 14px;
+    background: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #f5f5f5;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #0095f6;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+/* Кнопка с сильным скруглением */
+button {
+    height: 44px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 12px;
+    background: #0095f6;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover:not(:disabled) {
+    background: #007bb5;
+}
+
+button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    background: #1e3a5f;
+    color: #888;
+    cursor: not-allowed;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 22px 0;
+    color: #888;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.separator span {
+    flex: 1;
+    height: 1px;
+    background: #333;
+}
+
+/* Стили для ссылки на Facebook с иконкой */
+.facebook,
+.forgot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    margin: 16px 0;
+    color: #5ab0ff; /* Более яркий синий для темной темы */
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.facebook:hover,
+.forgot:hover {
+    color: #8cc4ff;
+}
+
+/* Блок регистрации */
+.signup {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 23px 10px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.signup a {
+    color: #0095f6;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+}
+
+/* Футер и кнопки магазинов */
+footer {
+    margin-top: 28px;
+    font-size: 13px;
+    color: #888;
+}
+
+.stores {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.stores span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    color: #f5f5f5;
+    padding: 10px 15px;
+    border-radius: 10px; /* Мягкие углы для кнопок */
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.stores span:hover {
+    background: #383838;
+}
+
+@media (max-width: 450px) {
+    .container {
+        width: 100%;
+        margin-top: 30px;
+        padding: 0 15px;
+    }
+
+    .login-card,
+    .signup {
+        border-left: none;
+        border-right: none;
+        border-radius: 0;
+    }
+}
